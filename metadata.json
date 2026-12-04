@@ -1,0 +1,6 @@
+{
+  "name": "VetScope",
+  "description": "Clinical animal health assessment, species-calibrated vital signs monitor, and veterinary triage assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
